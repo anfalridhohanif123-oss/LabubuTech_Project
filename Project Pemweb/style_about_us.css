@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* ABOUT US */
+    .about-atas {
+        position: relative;
+        height: auto;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #fff;
+    }
+
+    /* CONTENT */
+    .about-atas-content {
+        position: relative;
+        text-align: center;
+        color: black;
+        max-width: 600px;
+        padding: 20px;
+    }
+
+    .about-atas-content h1 {
+        font-size: 44px;
+        font-weight: 600;
+        margin-bottom: 15px;
+        font-family: "Georgia", serif;
+    }   
+
+    .about-atas-content p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #555;
+    }
+
+/* Latar Belakang */
+    .latar-belakang {
+    padding: 100px 10%;
+    background-color: #fff;
+    }
+
+    .latar-belakang-container {
+        display: flex;
+        align-items: center;
+        gap: 100px;
+    }
+
+    /* IMAGE */
+    .latar-belakang-image img {
+        width: 100%;
+        max-width: 340px;
+        display: flex;
+        margin-left: 180px;
+    }
+
+    /* TEXT */
+    .latar-belakang-text h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .latar-belakang-text h4 {
+        font-size: 16px;
+        font-style: italic;
+        margin: 25px 0 10px;
+    }
+
+    .latar-belakang-text p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #555;
+        max-width: 480px;
+        text-align: justify;
+    }
+
+    @media (max-width: 768px){
+        .about-atas {
+        padding: 40px 20px;
+    }
+
+    .about-atas-content {
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    .about-atas-content h1 {
+        font-size: 28px;
+    }
+
+    .about-atas-content p {
+        font-size: 13px;
+    }
+
+    .latar-belakang {
+        padding: 50px 20px;
+    }
+
+    .latar-belakang-container {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .latar-belakang-image img {
+        max-width: 220px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .latar-belakang-text h2 {
+        font-size: 24px;
+    }
+
+    .latar-belakang-text h4 {
+        font-size: 14px;
+    }
+
+    .latar-belakang-text p {
+        font-size: 13px;
+        max-width: 100%;
+        text-align: justify;
+    }
+    }
